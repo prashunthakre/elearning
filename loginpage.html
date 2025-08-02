@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & SignUp</title>
+    <link rel="stylesheet" href="loginpage.css">
+</head>
+<body>
+    <div class="container">
+        <div class="slider"></div>
+        
+        <div class="buttons">
+            <button class="login">Login</button>
+            <button class="signup">Sign Up</button>
+        </div>
+
+        <div class="form-section">
+            <form class="login-box">
+                <h2>Login</h2>
+                <input type="email" id="login-email" placeholder="Enter Email" required>
+                <input type="password" id="login-password" placeholder="Enter Password" required>
+                <p class="error" id="login-error"></p>
+                <button type="submit">Login</button>
+            </form>
+            
+            <form class="signup-box">
+                <h2>Sign Up</h2>
+                <input type="text" id="signup-name" placeholder="Enter Name" required>
+                <input type="email" id="signup-email" placeholder="Enter Email" required>
+                <input type="password" id="signup-password" placeholder="Create Password" required>
+                <p class="error" id="signup-error"></p>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="loginpage.js"></script>
+</body>
+</html>

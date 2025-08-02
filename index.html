@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gayu's Learning</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="book.webp" alt="Logo">
+            Gayu's Learning
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="slider-container">
+        <div class="slides" id="slider">
+            <div class="slide slide1">
+                <div class="hero-text">
+                    <h1>Welcome to Gayu's Learning Platform</h1>
+                    <p>Start your journey to knowledge today!</p>
+                    <button onclick="exploreCourses()">Explore Courses</button>
+                    <button onclick="login()">Login</button>
+                </div>
+            </div>
+            <div class="slide slide2">
+                <div class="hero-text">
+                    <h1>Learn More with Us!</h1>
+                    <p>Explore a variety of courses and skills.</p>
+                </div>
+            </div>
+            <div class="slide slide3">
+                <div class="hero-text">
+                    <h1>Join Now and Grow</h1>
+                    <p>Master AI, Web Development, and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="courses" class="courses">
+        <h2>Our Courses</h2>
+        <div class="course-container">
+            <div class="course-card">
+                <img src="web-developments.webp" alt="Course 1">
+                <h3>Web Development</h3>
+                <p>Learn the basics of programming and web development.</p>
+            </div>
+            <div class="course-card">
+                <img src="ai.jpg" alt="course 2">
+                <h3>Data science</h3>
+                <p>Advance your skills in data science and analytics.</p>
+            </div>
+            <div class="course-card">
+                <img src="machine learning.jpg" alt="Course 3">
+                <h3>Artificial Intelligence & Machine Learning</h3>
+                <p>Master artificial intelligence and machine learning.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="resources">
+        <h2>Learning Resources</h2>
+        <div class="resource-container">
+            <div class="resource-card">
+                <img src="9teen initiative.png" alt="9Teen Initiative">
+                <h3>9Teen Initiative</h3>
+                <p>Wellcome to 9Teen Initiative</p>
+                <a href="https://9teeninitiative.com/" target="_blank">9Teen Initiative</a>
+            </div>
+            <div class="resource-card">
+                <img src="coursera.svg" alt="Coursera">
+                <h3>Coursera</h3>
+                <p>Achieve your career goals with Coursera</p>
+                <a href="https://zt.ms/A694" target="_blank">Coursera</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <img src="WOMEN.jpg" alt="Website Maker">
+        <h3>Website Maker: Gayatri patle</h3>
+        <p>Gayu's Learning is an innovative platform designed to help students and professionals enhance their knowledge
+            through structured courses and expert guidance. Our mission is to provide high-quality, accessible education
+            to learners worldwide.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Enter your name" required>
+            <input type="email" placeholder="Enter your email" required>
+            <textarea placeholder="Enter your opinion" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
